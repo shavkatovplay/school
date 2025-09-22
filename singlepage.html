@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="single-page">
+        <div class="main">
+        <p class="oq">
+        <p>
+        <div class="cards-single">
+            <div class="card-single">
+                <div class="card-header-single">
+                    <img src="" class="negr" width="350px" alt="">
+                </div>
+                <div class="card-footer-single">
+                    <h1 class="ism"></h1>
+                </div>
+            </div>
+        </div>
+        <video src="" controls class="video"></video>
+        </div>
+        <br>
+        <br>
+        <br>
+    </div>
+
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            let urlSearch = window.location.search
+            let searchParams = new URLSearchParams(urlSearch)
+            let id = searchParams.get("id")
+            let makta = maktab.find(maktabb => maktabb.id == id)
+            document.querySelector(".negr").src = makta.image
+            document.querySelector(".ism").innerHTML = makta.fullname
+            document.querySelector(".video").src = makta.video
+            document.querySelector(".oq").innerHTML = `${makta.category}, "${makta.desc}"`
+        })
+    </script>
+    <script src="./db.js"></script>
+</body>
+</html>

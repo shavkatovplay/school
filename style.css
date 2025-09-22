@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.664), rgba(0, 0, 0, 0.664)), url(https://yandex-images.clstorage.net/Joli96389/b1d967MC6hO/wqy6pcqnoX-rDGqhfs6ZN4A0tRj-IWb23Go-hfuzgsXhzSyK4ahuIk_hoa11d503DwbXTAzEvLXlTH66G9qsy5J6_2BedCH7Kxy6MryP3aWTZziX9Gi3dB9u70E1OVnN6kfnADg18TyctTd6J-UO555dDIgSEv92sB5oa4MEoMMKOuE4AGunvCDCpjy4ClPgSnj3kPvkNfZepCRF_jWQgysLIUU-sHH60P38u-5nV2NbW4kdFRw0NjadpuxGSujIyP9s98JpqPfmASN-9s9YpUr6sto8qza1GSEpSbF2GkguSeXMNj33ctz0sTIjJhYrWFgAWt0avj-yXqHjjQ-tx8P3bTVOoaS8J4VqdHYLUKkLOTwdtqR_tF_nqIz6OlwO4oJiRTj5MzIcvP93aCZY5hdeSNGUWbDwMxTrakML4QKEcux_AmGsfCBNLjgzBpDnA3B3XP2vuDgXLGUCc3pZSeSDbk008nL2U_FwvW8pleASU8UUFdvxcH4ao6QMTiFBCj_tcA9oqnJqCiX5tEYRYcw4shv-q_7_F6fpAXE8mwBiQe1Oc_CwdNP-Nrpj6dspGtKLHdXXt3wz2GxvhMNoDgp6az-IJ2ix6wuj83yMnSIKsHjZdG29PxTqrM8499UOZIOtgjv-fX1R-Df3rGndItpWRlDU2PSxMNBqLQTN6w8COy94ROLqNmZKpHF5SxzsTrhzE35ivrFcou5INntTwasFr4_5Mfr1FjT9PmWul65dlMUcmNI4f3lQ5aeITCeBS3Blfo_orDJtxe37dgme4ox-_t36rPEzFCvlAT47Wc3jgaiP-HG_ORO2MrCorpahEFGD1NGb9f0w3CNrgw5kRkowr_tL6WF-aMBm8rUEk6HHNfYTdSKwthZnp0Cz_9KJZgRhyPG5vrRW_HW_oKIW5VPSBdqT0Xz_P1Ltpg5DrcmF9yh7gCKkeeiG5_f3xtFvhrA7UjRvOP6VrCwMts);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.first-section {
+    height: 5 00vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav {
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    justify-content: space-around;
+    display: flex;
+    color: white;
+}
+
+.nav p {
+    margin-top: 12px;
+    font-size: 20px;
+    text-shadow: 0px 0px 10px white;
+}
+
+.nav h1 {
+    text-shadow: 0px 0px 10px white;
+}
+h1{
+    text-shadow: 0px 0px 20px white;
+}
+.forjs {
+    text-align: center;
+    width: 20%;
+    height: 100px;
+    color: white;
+    text-shadow: 0px 0px 10px white;
+    margin-right: 20px;
+}
+
+.carousel img {
+    width: 100px;
+    height: 1000px;
+}
+
+.cards {
+    width: 400px;
+    height: 500px;
+    border-radius: 5px;
+    flex-direction: column;
+    background-color: white;
+    text-align: center;
+}
+
+.card-headers {
+    width: 100%;
+    height: 60%;
+}
+
+.card-headers img {
+    width: 100%;
+    height: 100%;
+}
+
+.card-footers {
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(rgba(255, 0, 0, 0.301), rgba(0, 0, 255, 0.356), rgba(0, 128, 0, 0.199));
+    color: white;
+}
+
+.cardss {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.cards-single {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.card-single {
+    width: 500px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-header-single {
+    width: 100%;
+    height: 60%;
+}
+
+.card-footer-single {
+    margin-top: 5px;
+    height: 60%;
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+}
+
+.single-page {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.single-page p {
+    width: 50%;
+    font-size: 50px;
+    display: flex;
+}
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.video {
+    width: 500px;
+    height: 300px;
+    display: flex;
+}
+.nav p:active {
+    text-shadow: 0px 0px 50px white;
+}
+
+.nav h1:active {
+    text-shadow: 0px 0px 50px white;
+}
+
+.nav p:hover {
+    cursor: pointer;
+}
+
+.nav h1:hover {
+    cursor: pointer;
+}
